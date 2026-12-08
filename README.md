@@ -64,11 +64,6 @@ The project covers the following e-commerce business domains:
 
 ---
 
-## Responsibilities
-
-*To be documented.*
-
----
 
 ## Getting Started
 
