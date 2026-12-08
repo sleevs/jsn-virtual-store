@@ -42,7 +42,7 @@ The project focuses on the following engineering objectives:
 
 ## Technology Stack
 
-- Java 21
+- Java 17
 - Maven
 - Spring Boot
 - Docker
